@@ -1,0 +1,2 @@
+id_pemain,nama,instansi,rating,rating_awal,jumlah_babak,skor_babak,lawan_babak,elo_babak,tie_break,status
+PLYR-001,Ivani Agus Shaputra,Universitas Lampung,2200,2200,3,0.0;0.0;0.0,;;,0;0;0,0.0,Aktif
