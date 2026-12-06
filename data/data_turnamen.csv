@@ -1,2 +1,13 @@
 id_pemain,nama,instansi,rating,rating_awal,jumlah_babak,skor_babak,lawan_babak,elo_babak,tie_break,status
-PLYR-001,Ivani Agus Shaputra,Universitas Lampung,2200,2200,3,0.0;0.0;0.0,;;,0;0;0,0.0,Aktif
+PLYR-001,Ivani Agus Shaputra,Universitas Lampung,2200,2200,5,1.0;0.0;0.0;0.0;0.0,PLYR-012;;;;,0;0;0;0;0,0.0,Aktif
+PLYR-002,Pandu,ITERA,1009,1000,5,0.5;0.0;0.0;0.0;0.0,PLYR-006;;;;,9;0;0;0;0,0.5,Aktif
+PLYR-003,Restu,Universitas Lampung,1399,1400,5,0.0;0.0;0.0;0.0;0.0,PLYR-008;;;;,-1;0;0;0;0,1.0,Aktif
+PLYR-004,Wira,UBL,1481,1500,5,0.0;0.0;0.0;0.0;0.0,PLYR-005;;;;,-19;0;0;0;0,1.0,Aktif
+PLYR-005,Adi,Universitas Lampung,919,900,5,1.0;0.0;0.0;0.0;0.0,PLYR-004;;;;,19;0;0;0;0,0.0,Aktif
+PLYR-006,Andi,UBL,1491,1500,5,0.5;0.0;0.0;0.0;0.0,PLYR-002;;;;,-9;0;0;0;0,0.5,Aktif
+PLYR-007,Jova,ITERA,1299,1300,5,0.0;0.0;0.0;0.0;0.0,PLYR-009;;;;,-1;0;0;0;0,1.0,Aktif
+PLYR-008,Yolan,Universitas Lampung,2001,2000,5,1.0;0.0;0.0;0.0;0.0,PLYR-003;;;;,1;0;0;0;0,0.0,Aktif
+PLYR-009,Aldo,Universitas Lampung,1801,1800,5,1.0;0.0;0.0;0.0;0.0,PLYR-007;;;;,1;0;0;0;0,0.0,Aktif
+PLYR-010,Yusuf,ITERA,1602,1600,5,1.0;0.0;0.0;0.0;0.0,PLYR-011;;;;,2;0;0;0;0,0.0,Aktif
+PLYR-011,Andi,UBL,1198,1200,5,0.0;0.0;0.0;0.0;0.0,PLYR-010;;;;,-2;0;0;0;0,1.0,Aktif
+PLYR-012,Farid,ITERA,1400,1400,5,0.0;0.0;0.0;0.0;0.0,PLYR-001;;;;,0;0;0;0;0,1.0,Aktif

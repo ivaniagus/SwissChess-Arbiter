@@ -1,4 +1,56 @@
 {
-  "nomor_awal": {},
-  "babak": {}
+  "nomor_awal": {
+    "PLYR-001": 1,
+    "PLYR-008": 2,
+    "PLYR-009": 3,
+    "PLYR-010": 4,
+    "PLYR-006": 5,
+    "PLYR-004": 6,
+    "PLYR-012": 7,
+    "PLYR-003": 8,
+    "PLYR-007": 9,
+    "PLYR-011": 10,
+    "PLYR-002": 11,
+    "PLYR-005": 12
+  },
+  "babak": {
+    "1": [
+      {
+        "papan": 1,
+        "putih": "PLYR-001",
+        "hitam": "PLYR-012",
+        "hasil": 1.0
+      },
+      {
+        "papan": 2,
+        "putih": "PLYR-003",
+        "hitam": "PLYR-008",
+        "hasil": 0.0
+      },
+      {
+        "papan": 3,
+        "putih": "PLYR-009",
+        "hitam": "PLYR-007",
+        "hasil": 1.0
+      },
+      {
+        "papan": 4,
+        "putih": "PLYR-011",
+        "hitam": "PLYR-010",
+        "hasil": 0.0
+      },
+      {
+        "papan": 5,
+        "putih": "PLYR-006",
+        "hitam": "PLYR-002",
+        "hasil": 0.5
+      },
+      {
+        "papan": 6,
+        "putih": "PLYR-005",
+        "hitam": "PLYR-004",
+        "hasil": 1.0
+      }
+    ]
+  }
 }
